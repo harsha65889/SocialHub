@@ -1,0 +1,9 @@
+{
+  "crons": [
+    { "path": "/api/cron/publish-due", "schedule": "* * * * *" },
+    { "path": "/api/cron/meta-sync", "schedule": "20 18 * * *" },
+    { "path": "/api/cron/insights-sync", "schedule": "30 19 * * *" },
+    { "path": "/api/cron/trends-snapshot", "schedule": "0 1 * * *" },
+    { "path": "/api/cron/data-retention", "schedule": "0 20 * * *" }
+  ]
+}

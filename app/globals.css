@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f4f3fb;
+  --color-ink: #16132b;
+  --color-ink-2: #221e45;
+  --color-muted: #6b6889;
+  --color-line: #e5e3f2;
+  --color-brand: #6d4aff;
+  --color-brand-600: #5a38ee;
+  --color-brand-50: #efeaff;
+  --color-coral: #ff6b4a;
+  --color-mint: #12b886;
+  --font-sans: ui-sans-serif, "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --shadow-card: 0 1px 2px rgb(22 19 43 / 0.04), 0 8px 24px -12px rgb(22 19 43 / 0.12);
+}
+
+html,
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cfcbe8 transparent;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.field {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.field:focus {
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px rgb(109 74 255 / 0.15);
+}
+.field::placeholder {
+  color: #a9a6c2;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+.skeleton {
+  background: linear-gradient(90deg, #ece9f8 25%, #f6f4fd 37%, #ece9f8 63%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 0.75rem;
+}
